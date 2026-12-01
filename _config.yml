@@ -12,9 +12,9 @@ title_separator          : "-"
 subtitle                 : 
 name                     : "Qiwei Song"
 description              : ""
-url                     : "https://qiweisong.github.io"
+url                     : "https://qiwei-song.github.io"
 baseurl                 : ""
-repository               : "qiwei-song/qiweisong.github.io"
+repository               : "qiwei-song/qiwei-song.github.io"
 google_scholar_stats_use_cdn : true
 
 # google analytics
