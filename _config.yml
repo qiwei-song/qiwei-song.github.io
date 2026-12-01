@@ -28,7 +28,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Qiwei Song"
-  avatar           : "images/android-chrome-512x512.jpg"
+  avatar           : "images/square-512x512.jpg"
   bio              : "The Chinese University of Hong Kong"
   location         : "Hong Kong SAR, China"
   employer         :

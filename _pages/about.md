@@ -32,26 +32,26 @@ Feel free to reach out if you'd like to discuss research or explore potential co
   <div class="highlight-block floating-card">
     <h3><i class="fas fa-microscope"></i> Urban Researcher</h3>
     <ul>
-      <li>Research focus on <span class="accent-text">computational methods</span></li>
-      <li>Internships at <span class="primary-gradient-text">top institutions</span></li>
+      <li>Research focus on <span class="accent-text">urban science</span></li>
+      <li>With topics related to <span class="primary-gradient-text">open space, accessibility, travel behaviour, quality of life</span></li>
       <li>Publications at <span class="accent-text">LANDUP</span>, <span class="accent-text">TRPD</span></li>, etc.
     </ul>
   </div>
   
   <div class="highlight-block floating-card">
-    <h3><i class="fas fa-pen-fancy"></i> Content Creator</h3>
+    <h3><i class="fas fa-pen-fancy"></i> Practitioner</h3>
     <ul>
-      <li>Technical blogs with <span class="accent-text">500K+ views</span></li>
-      <li>Active on <a href="https://www.xiaohongshu.com/user/profile/60c47bae000000000100b07e" class="link-accent">Xiaohongshu</a></li>
-      <li><a href="https://mp.weixin.qq.com/s/5wn3NvB2FBpJD1jK0L4qbQ" class="link-accent">Articles</a> about <span class="primary-gradient-text">Tech & Humanities</span></li>
+      <li>Practiced in <span class="accent-text">Canada, UK, and China</span></li>
+      <li>Worked on <span class="accent-text">projects in Canada, France, Saudi Arabia and China</span></li>
+      <!-- <li><a href="https://mp.weixin.qq.com/s/5wn3NvB2FBpJD1jK0L4qbQ" class="link-accent">Articles</a> about <span class="primary-gradient-text">Tech & Humanities</span></li> -->
     </ul>
   </div>
   
   <div class="highlight-block floating-card">
     <h3><i class="fas fa-globe-asia"></i> Life Explorer</h3>
     <ul>
-      <li>Visited <span class="accent-text">9 countries</span> worldwide</li>
-      <li>Traveled to <span class="accent-text">32 provinces</span> in China</li>
+      <li>Visited <span class="accent-text">10+ countries</span> worldwide</li>
+      <!-- <li>Traveled to <span class="accent-text">32 provinces</span> in China</li> -->
       <li>Rich experience in <span class="primary-gradient-text">social work</span></li>
     </ul>
   </div>
@@ -228,10 +228,10 @@ Feel free to reach out if you'd like to discuss research or explore potential co
 - *2018*: 2018 ASLA (American Society of Landscape Architects) Student Honor Award, Analysis and Planning Category
 - *2018*: 2018 ASLA (American Society of Landscape Architects) Certificate of Merit
 
-
+{% comment %}
 # <i class="fas fa-blog"></i> Blogs
-
-<div class="blog-grid">
+<!-- 
+<!-- <div class="blog-grid">
   <div class="blog-card">
     <div class="blog-card-image">
       <div class="blog-badge">November, 2025</div>
@@ -327,7 +327,7 @@ Feel free to reach out if you'd like to discuss research or explore potential co
     </div>
   </div> -->
 
-  <div class="blog-card">
+  <!-- <div class="blog-card">
     <div class="blog-card-image">
       <div class="blog-badge">November, 2023</div>
       <img src="images/pic03.jpg" alt="LLMs Technology">
@@ -358,4 +358,5 @@ Feel free to reach out if you'd like to discuss research or explore potential co
       </div>
     </div>
   </div>
-</div>
+</div> --> --> -->
+{% endcomment %}
